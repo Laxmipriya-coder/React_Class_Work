@@ -250,4 +250,15 @@ open source js library used to manage and centralize application state
 it takes two argument first on eis callback function and dependency array
 it always return a memoize function
 
-# 
+# Endpoint add we take
+# POST  add new data
+in fetch the second parameter take 3 arguments
+method
+head
+body
+it creates it own id in dummy json
+
+# PUT and PATCH update the data
+The complete element will be updated in PUT Method
+Specific property will update in patch 
+if you want to update specific property we use PATCH method
