@@ -185,19 +185,14 @@ function Card() {
 
     return (
         <>
-            <div className="container py-4">
-
-                {/* Header */}
-                <div className="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
-
-                    <div>
-                        <h1 className="fw-bold">Product Dashboard</h1>
-
-                        <p className="text-secondary mb-0">
-                            Explore and manage your product collection.
+        <div className="container py-4">
+            <div className="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+                <div>
+                    <h1 className="fw-bold">Product Dashboard</h1>
+                    <p className="text-secondary mb-0">
+                        Explore and manage your product collection.
                         </p>
-                    </div>
-
+                </div>
                     <button
                         className="btn btn-primary"
                         onClick={() => setShowModal(true)}
