@@ -9,7 +9,7 @@ function App() {
   return (
     <>
       <Navbar />
-      {/* <Card/> */}
+      <Card/>
       <Parent/>
     </>)
 }
