@@ -5,8 +5,8 @@ import Parent from './components/Parent'
 function App() {
   return (
     <>
-   {/* <Card/> */}
-   <Parent/>
+   <Card/>
+   {/* <Parent/> */}
     </>
   ) 
 }
